@@ -18,7 +18,7 @@
   "dependencies": {},
   "devDependencies": {
     "@commitlint/cli": "^21.2.4",
-    "@commitlint/config-conventional": "^21.2.4",
+    "@commitlint/config-conventional": "^21.3.0",
     "@eslint/js": "^10.0.1",
     "@nx/eslint": "24.0.4",
     "@nx/eslint-plugin": "24.0.4",
