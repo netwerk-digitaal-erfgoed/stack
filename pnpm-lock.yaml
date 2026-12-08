@@ -115,8 +115,8 @@ importers:
         version: 2.9.1
     devDependencies:
       '@lde/pipeline':
-        specifier: ^0.51.1
-        version: 0.51.1
+        specifier: ^0.52.0
+        version: 0.52.0
       '@lde/search':
         specifier: ^0.50.1
         version: 0.50.1(vitest@5.1.0)
@@ -127,14 +127,14 @@ importers:
         specifier: ^0.12.0
         version: 0.12.1
       '@lde/pipeline':
-        specifier: ^0.51.1
-        version: 0.51.1
+        specifier: ^0.52.0
+        version: 0.52.0
       '@lde/pipeline-console-reporter':
-        specifier: ^0.42.1
-        version: 0.42.1(@lde/pipeline@0.51.1)
+        specifier: ^0.43.0
+        version: 0.43.0(@lde/pipeline@0.52.0)
       '@lde/pipeline-shacl-validator':
-        specifier: ^0.34.1
-        version: 0.34.1(@lde/dataset@0.10.1)(@lde/pipeline@0.51.1)
+        specifier: ^0.35.0
+        version: 0.35.0(@lde/dataset@0.10.1)(@lde/pipeline@0.52.0)
       '@lde/sparql-qlever':
         specifier: ^0.23.0
         version: 0.23.0
@@ -1736,11 +1736,11 @@ packages:
   '@lde/distribution-downloader@0.9.1':
     resolution: {integrity: sha512-+8ycZwSz0L/KcloyOGWjUolKdF8PM9HcC5UHa1K4MJg/+yGv3veWcTvaTmG3LVd1XS6qEMOjr5ZLQEdyuRt1jA==}
 
-  '@lde/distribution-health@0.10.0':
-    resolution: {integrity: sha512-BHWIZBbEpZ1ik/7ZtWnAnwJpFDMvv+3VFtcsmWs1PmYdwWDw6lnJN5eNC/RuAO9dvEPQMXhI10tv0z92qsoJbw==}
+  '@lde/distribution-health@0.10.1':
+    resolution: {integrity: sha512-1Y/BVG0iK2vvmdbFvy7ywuMBZxwOvHBvH/ep81j5icOz1cEA5J7BM7624uCnsIEl9eQT64blwhFy2u49GGHVQQ==}
 
-  '@lde/distribution-probe@0.8.0':
-    resolution: {integrity: sha512-nVxc67Blmo3nJ2Hw7g/Hc95LhlrAeHYZl0Zj2+p75sfkxBRDt+ONOeeoikZoLVRLB9IF+PiymypHEwKTY7s8Ow==}
+  '@lde/distribution-probe@0.8.1':
+    resolution: {integrity: sha512-N4go1bor/4Mme6+KMXR3KBmTMgiLoA26lR/VSqHDGsNqnuRJAytD480WoiAfwERBeXtUi+FpoLfy7ah8UELFSg==}
 
   '@lde/host-limiter@0.5.0':
     resolution: {integrity: sha512-b1K1VeJVmMruFoX0Y+7I1AQgHOk1U7vVZn8v0cme9izwnpTFJo7g6dy8XrGvqpxikNtSs/x8U6igGGP4KZsnmw==}
@@ -1750,19 +1750,19 @@ packages:
     resolution: {integrity: sha512-BNyrN07s2CkDxRBPPm5gfkRbtbJUyiBMu50SWLNRRUBlQQGUVjkB0sDE8zBLYyA7PrzE5LbYlm/ubKzs8/8aUw==}
     engines: {node: '>=24'}
 
-  '@lde/pipeline-console-reporter@0.42.1':
-    resolution: {integrity: sha512-kbDSs8QT2ucctYrCFEBhOhHD2yHeIPP+W6TSh3ywtCx1Gx+KV6yPwIT0CX+E1uzyHKioEmUZJ0shRh604dSqcA==}
+  '@lde/pipeline-console-reporter@0.43.0':
+    resolution: {integrity: sha512-aVv0j4F8QKxgGqiQdbB/DdCKI84HDoieUtX9hsRhsPIOcmsTUTSFBCqXToc0a+MqnbehTePNCTOLv+ruFDNMDA==}
     peerDependencies:
-      '@lde/pipeline': ^0.51.1
+      '@lde/pipeline': ^0.52.0
 
-  '@lde/pipeline-shacl-validator@0.34.1':
-    resolution: {integrity: sha512-uLhs1wSrtXeN2XKbIaQsrx0WTUM7QfBr/NMCyaAs5JPQj3pfEnZ8qyDk5EJ3ppDcjuetQKaFFZYCcIWlOPJn0g==}
+  '@lde/pipeline-shacl-validator@0.35.0':
+    resolution: {integrity: sha512-8q8Uv2xToG9HRpM5udXovY8odWz70l3rIWEA6sRB6BeQjhaOTwcquy9xPCDdJqlAgdF/0Ry5/4lU6R1uhXeffA==}
     peerDependencies:
       '@lde/dataset': ^0.10.1
-      '@lde/pipeline': ^0.51.1
+      '@lde/pipeline': ^0.52.0
 
-  '@lde/pipeline@0.51.1':
-    resolution: {integrity: sha512-wuYvZoYMGDcueoTwB5cLO8g5uRx5xjWAJ0dPVxUy5LIAe898w7o/HGj9uEY3/GatkeziUF2fippFQVB+kM/9Kg==}
+  '@lde/pipeline@0.52.0':
+    resolution: {integrity: sha512-5+4h/uw8yRiU+9+COlluO+m/scNkLKEEv7UtDldUVA3xwZ8mPGbO+xhTulGcvo1XFmxzpxwHdOIYyBgbZ5W2kg==}
 
   '@lde/public-fetch@0.1.0':
     resolution: {integrity: sha512-682wiP1q/a+Ra9uqH/DwCH1uZEaX/baUoNkZH497w+xkHltK24pT3OplUpiwN+L4G6NqGNSRZwvEJWqNjgiFGg==}
@@ -2505,8 +2505,8 @@ packages:
   '@swc/types@0.1.26':
     resolution: {integrity: sha512-lyMwd7WGgG79RS7EERZV3T8wMdmPq3xwyg+1nmAM64kIhx5yl+juO2PYIHb7vTiPgPCj8LYjsNV2T5wiQHUEaw==}
 
-  '@tpluscode/rdf-ns-builders@5.1.0':
-    resolution: {integrity: sha512-gVH5Mc4tNWZD+SALr0OqgDH+MaMjjdNfiUfEGmsgEjgLokNzxQSf+Co8COvl+RSngUPNelx8BrqA+izE34Ttwg==}
+  '@tpluscode/rdf-ns-builders@7.0.0':
+    resolution: {integrity: sha512-IPsUWeYl9h8bWpSoUL/o/O3iy+hYPr06HOSHyM4ruRP01XLfRDSfXoi76hMTQF2aTdtv2NC+y/AdENeR4Z6GZw==}
 
   '@traqula/algebra-sparql-1-1@1.4.0':
     resolution: {integrity: sha512-ivTiVFCB+jS5BZa0BKH4zG6ozpYWHry7UQnlGBkiQK0SoColrSHbyTJ/9Um/b/dtMnU5qjfiOnccD6CV6iL/Ag==}
@@ -2528,12 +2528,24 @@ packages:
     resolution: {integrity: sha512-xVp6sblElVsZeeXIQQ8KNRiUFqobNT/IfgWNymlUlICi69aLJWydSWsKcH+TnS5Sz7LW2BoFpoQiIcErXaXPfQ==}
     engines: {node: ^20.19.0 || >=22.12.0}
 
+  '@traqula/core@1.5.0':
+    resolution: {integrity: sha512-KU2yDB2/Lf3Ay1bhHcIbwL2cAjW7EISUhO4n9MlugxDgHwOd5GswFUkxQIyu66E6pHPVoklL5VASV7pJG26RvA==}
+    engines: {node: ^20.19.0 || >=22.12.0}
+
   '@traqula/generator-sparql-1-1@1.4.0':
     resolution: {integrity: sha512-4C3UETTYFSe8xRKwxkbddRgmBfMncpgk3lcmbgFaFsVatHpZe2CdKFZc+oW+hF8tOu2biJXc09YUdKeWiFNOzw==}
     engines: {node: ^20.19.0 || >=22.12.0}
 
+  '@traqula/generator-sparql-1-1@1.5.0':
+    resolution: {integrity: sha512-tx/swfS/8/M05pJgsxUxbrSIW4LCJt71VbguK+qoelVXm9O56H4qQGwTbs99w9R++m5h/nDxkf/h/Y5G6jlVxA==}
+    engines: {node: ^20.19.0 || >=22.12.0}
+
   '@traqula/parser-sparql-1-1@1.4.0':
     resolution: {integrity: sha512-+EcGTlk7QzRBJVH81pE8SDNSneD1glYnfcVNkQi4yWXA7Tw0IYfsINKmNawfJxylcjGr44arh3Qn4HBNtB2agg==}
+    engines: {node: ^20.19.0 || >=22.12.0}
+
+  '@traqula/parser-sparql-1-1@1.5.0':
+    resolution: {integrity: sha512-7CrkJxArlOpsQB6omr4s38xEiCncJk4NJ622S8YYcHbNyS4fXmB1nPcSVHKNNzyXP6wYLlsPKyCrInpYzkJInw==}
     engines: {node: ^20.19.0 || >=22.12.0}
 
   '@traqula/parser-sparql-1-2@1.4.0':
@@ -2542,6 +2554,10 @@ packages:
 
   '@traqula/rules-sparql-1-1@1.4.0':
     resolution: {integrity: sha512-EuFbKVUOJQGBlRqoG6+aNoZXft3p1H9a4Yn9iHYsxgv5AKlUu8XzweyKh3ouvQk3P+qO2KWnsGwZ8Z3kEPQ/jg==}
+    engines: {node: ^20.19.0 || >=22.12.0}
+
+  '@traqula/rules-sparql-1-1@1.5.0':
+    resolution: {integrity: sha512-wkTSHGwJkjhs/tUHR0Up4KvwBlK+zvsEhWVCcPcmEDIHE124237hMo4ZPhk9UYMILKJbaqpUbaFg2VZ5DiWK2Q==}
     engines: {node: ^20.19.0 || >=22.12.0}
 
   '@traqula/rules-sparql-1-2@1.4.0':
@@ -2865,9 +2881,6 @@ packages:
   '@yarnpkg/lockfile@1.1.0':
     resolution: {integrity: sha512-GpSwvyXOcOOlV70vbnzjj4fW5xW/FdUF6nQEt1ENy7m4ZCczi1+/buVUPAqmGfqznsORNFzUMjctTIp8a9tuCQ==}
 
-  '@zazuko/prefixes@2.6.4':
-    resolution: {integrity: sha512-5T5b8EWg/rgKpp8JoRqnoSZl/jRzEgJU1fTemb4kzsk26AoIn7LEMYr8S3QQUlGX8odZcvWgIfAhsksarW368A==}
-
   '@zkochan/js-yaml@0.0.7':
     resolution: {integrity: sha512-nrUSn7hzt7J6JWgWGz78ZYI8wj+gdIJdk0Ynjpp8l+trkn58Uqsf6RYrYkEK+3X18EX+TNdtJI0WxAtc+L84SQ==}
     hasBin: true
@@ -3187,10 +3200,6 @@ packages:
   chalk@4.1.2:
     resolution: {integrity: sha512-oKnbhFyRIXpUuez8iBMmyEa4nbj4IOQyuhc/wy9kY7/WVPcwIO9VA668Pu8RkO7+0G76SLROeyw9CpQ061i4mA==}
     engines: {node: '>=10'}
-
-  chalk@5.6.2:
-    resolution: {integrity: sha512-7NzBL0rN6fMUW+f7A6Io4h40qQlG+xGmtMxfbnH/K7TAtt8JQWVQK+6g0UXKMeVJoyV5EkkNsErQ8pVD3bLHbA==}
-    engines: {node: ^12.17.0 || ^14.13 || >=16.0.0}
 
   chalk@6.0.1:
     resolution: {integrity: sha512-/Ce6KNm3vIbWdMlNna6RVIZ/ICQxnJxCicet5LBKK9ZffBkqzDw0xh9EiKSljdRtiIQ1S1z4YgcscUUGzNCWrA==}
@@ -4655,13 +4664,13 @@ packages:
     resolution: {integrity: sha512-6IpQ7mKUxRcZNLIObR0hz7lxsapSSIYNZJwXPGeF0mTVqGKFIXj1DQcMoT22S3ROcLyY/rz0PWaWZ9ayWmad9g==}
     engines: {node: '>= 0.8.0'}
 
+  ora@10.0.0:
+    resolution: {integrity: sha512-jlxvSlLi1aKgPUnRf8NMjwyor1CM4K+faxuycHYTvygjjtkM596tQBXGEp/PQAVqzftrCBMRJlw6+RAJS5nOtQ==}
+    engines: {node: '>=22'}
+
   ora@5.4.1:
     resolution: {integrity: sha512-5b6Y85tPxZZ7QytO+BQzysW31HJku27cRIlkbAXaNx+BdcVi+LlRFmVXzeF6a7JCwJpyw5c4b+YSVImQIrBpuQ==}
     engines: {node: '>=10'}
-
-  ora@9.4.1:
-    resolution: {integrity: sha512-6VlU9MLXbjVQD04AZCMX28hVtA5bUoadvUqO76MUCVA0ilwJbMiHsITRPfyVm6p/BC0Av/BXMujx39WCe1LEqw==}
-    engines: {node: '>=20'}
 
   oxc-resolver@11.20.0:
     resolution: {integrity: sha512-CblytBiV/a/ZXY34dsVU2NxhIOxMXst8CvDCtyBelVITgd7PLrKzbEbA6oKLdPjvDKDzCiW48qzmzZ+mYaqn+g==}
@@ -4691,10 +4700,6 @@ packages:
   parse-json@5.2.0:
     resolution: {integrity: sha512-ayCKvm/phCGxOkYRSCM82iDwct8/EonSEgCSxWxD7ve6jHggsFl4fZVQBPRNgQoKiuV/odhFrGzQXZwbifC8Rg==}
     engines: {node: '>=8'}
-
-  parse-ms@4.0.0:
-    resolution: {integrity: sha512-TXfryirbmq34y8QBwgqCVLi+8oA3oWx2eAnSn62ITyEhEYaWRlVZ2DvMM9eZbMs/RfxPu/PK/aBLyGj4IrqMHw==}
-    engines: {node: '>=18'}
 
   parseurl@1.3.3:
     resolution: {integrity: sha512-CiyeOxFT/JZyN5m0z9PfXw4SCBJ6Sygz1Dpl0wqjlhDEGGBP1GnsUVEL0p63hoG1fcj3fHynXi9NYO4nWOL+qQ==}
@@ -4789,9 +4794,9 @@ packages:
     engines: {node: '>=14'}
     hasBin: true
 
-  pretty-ms@9.3.1:
-    resolution: {integrity: sha512-HzMy3Geq23nVALD/M2LliU+F+M+gVNsvkQWWqeBZ8HDiCgzo6YPJ/Omrmtq24EFrIsk0a3EkQGEd7bDOo+IhGA==}
-    engines: {node: '>=18'}
+  pretty-ms@10.0.0:
+    resolution: {integrity: sha512-6BWuxY2dCNgT45VnGzZcfNy7WeLqXiZqhhy4aHThTE6KI56R2ZBw9HQ7spPFKYchDizvJbPxTEknIpmW4FSmQA==}
+    engines: {node: '>=22'}
 
   process-nextick-args@2.0.1:
     resolution: {integrity: sha512-3ouUOpQhtgrbOa17J7+uxOTpITYWaGP7/AhoR3+A+/1e9skrzelGi/dXzEYyvbxubEF6Wn2ypscTKiKJFFn1ag==}
@@ -9333,15 +9338,15 @@ snapshots:
       filenamify-url: 4.0.0
       tslib: 2.9.1
 
-  '@lde/distribution-health@0.10.0':
+  '@lde/distribution-health@0.10.1':
     dependencies:
-      '@lde/distribution-probe': 0.8.0
+      '@lde/distribution-probe': 0.8.1
       '@lde/sparql-importer': 0.11.1
       tslib: 2.9.1
     transitivePeerDependencies:
       - encoding
 
-  '@lde/distribution-probe@0.8.0':
+  '@lde/distribution-probe@0.8.1':
     dependencies:
       '@lde/dataset': 0.10.1
       '@lde/host-limiter': 0.5.0
@@ -9360,19 +9365,19 @@ snapshots:
       '@iiif/parser': 4.0.6
       tslib: 2.9.1
 
-  '@lde/pipeline-console-reporter@0.42.1(@lde/pipeline@0.51.1)':
+  '@lde/pipeline-console-reporter@0.43.0(@lde/pipeline@0.52.0)':
     dependencies:
-      '@lde/pipeline': 0.51.1
+      '@lde/pipeline': 0.52.0
       chalk: 6.0.1
       log-symbols: 7.0.1
-      ora: 9.4.1
-      pretty-ms: 9.3.1
+      ora: 10.0.0
+      pretty-ms: 10.0.0
       tslib: 2.9.1
 
-  '@lde/pipeline-shacl-validator@0.34.1(@lde/dataset@0.10.1)(@lde/pipeline@0.51.1)':
+  '@lde/pipeline-shacl-validator@0.35.0(@lde/dataset@0.10.1)(@lde/pipeline@0.52.0)':
     dependencies:
       '@lde/dataset': 0.10.1
-      '@lde/pipeline': 0.51.1
+      '@lde/pipeline': 0.52.0
       '@rdfjs/types': 2.0.1
       rdf-dereference: 5.0.0
       rdf-ext: 2.6.0
@@ -9381,21 +9386,21 @@ snapshots:
     transitivePeerDependencies:
       - encoding
 
-  '@lde/pipeline@0.51.1':
+  '@lde/pipeline@0.52.0':
     dependencies:
       '@lde/dataset': 0.10.1
       '@lde/dataset-registry-client': 0.12.1
-      '@lde/distribution-health': 0.10.0
-      '@lde/distribution-probe': 0.8.0
+      '@lde/distribution-health': 0.10.1
+      '@lde/distribution-probe': 0.8.1
       '@lde/host-limiter': 0.5.0
       '@lde/sparql-importer': 0.11.1
       '@lde/sparql-server': 0.6.0
       '@rdfjs/namespace': 2.0.1
       '@rdfjs/types': 2.0.1
-      '@tpluscode/rdf-ns-builders': 5.1.0
-      '@traqula/generator-sparql-1-1': 1.4.0
-      '@traqula/parser-sparql-1-1': 1.4.0
-      '@traqula/rules-sparql-1-1': 1.4.0
+      '@tpluscode/rdf-ns-builders': 7.0.0
+      '@traqula/generator-sparql-1-1': 1.5.0
+      '@traqula/parser-sparql-1-1': 1.5.0
+      '@traqula/rules-sparql-1-1': 1.5.0
       fetch-sparql-endpoint: 7.3.0
       filenamify-url: 4.0.0
       is-network-error: 1.3.2
@@ -10133,13 +10138,12 @@ snapshots:
     dependencies:
       '@swc/counter': 0.1.3
 
-  '@tpluscode/rdf-ns-builders@5.1.0':
+  '@tpluscode/rdf-ns-builders@7.0.0':
     dependencies:
       '@rdfjs/data-model': 2.1.2
       '@rdfjs/namespace': 2.0.1
       '@rdfjs/types': 2.0.1
       '@types/rdfjs__namespace': 2.0.10
-      '@zazuko/prefixes': 2.6.4
 
   '@traqula/algebra-sparql-1-1@1.4.0':
     dependencies:
@@ -10175,15 +10179,29 @@ snapshots:
     dependencies:
       '@traqula/chevrotain': 1.1.0
 
+  '@traqula/core@1.5.0':
+    dependencies:
+      '@traqula/chevrotain': 1.1.0
+
   '@traqula/generator-sparql-1-1@1.4.0':
     dependencies:
       '@traqula/core': 1.3.0
       '@traqula/rules-sparql-1-1': 1.4.0
 
+  '@traqula/generator-sparql-1-1@1.5.0':
+    dependencies:
+      '@traqula/core': 1.5.0
+      '@traqula/rules-sparql-1-1': 1.5.0
+
   '@traqula/parser-sparql-1-1@1.4.0':
     dependencies:
       '@traqula/core': 1.3.0
       '@traqula/rules-sparql-1-1': 1.4.0
+
+  '@traqula/parser-sparql-1-1@1.5.0':
+    dependencies:
+      '@traqula/core': 1.5.0
+      '@traqula/rules-sparql-1-1': 1.5.0
 
   '@traqula/parser-sparql-1-2@1.4.0':
     dependencies:
@@ -10197,6 +10215,11 @@ snapshots:
     dependencies:
       '@traqula/chevrotain': 1.1.0
       '@traqula/core': 1.3.0
+
+  '@traqula/rules-sparql-1-1@1.5.0':
+    dependencies:
+      '@traqula/chevrotain': 1.1.0
+      '@traqula/core': 1.5.0
 
   '@traqula/rules-sparql-1-2@1.4.0':
     dependencies:
@@ -10669,8 +10692,6 @@ snapshots:
 
   '@yarnpkg/lockfile@1.1.0': {}
 
-  '@zazuko/prefixes@2.6.4': {}
-
   '@zkochan/js-yaml@0.0.7':
     dependencies:
       argparse: 2.0.1
@@ -10986,8 +11007,6 @@ snapshots:
     dependencies:
       ansi-styles: 4.3.0
       supports-color: 7.2.0
-
-  chalk@5.6.2: {}
 
   chalk@6.0.1: {}
 
@@ -12514,6 +12533,17 @@ snapshots:
       type-check: 0.4.0
       word-wrap: 1.2.5
 
+  ora@10.0.0:
+    dependencies:
+      chalk: 6.0.1
+      cli-cursor: 5.0.0
+      cli-spinners: 3.4.0
+      is-interactive: 2.0.0
+      is-unicode-supported: 2.1.0
+      log-symbols: 7.0.1
+      stdin-discarder: 0.3.2
+      string-width: 8.3.0
+
   ora@5.4.1:
     dependencies:
       bl: 4.1.0
@@ -12525,17 +12555,6 @@ snapshots:
       log-symbols: 4.1.0
       strip-ansi: 6.0.1
       wcwidth: 1.0.1
-
-  ora@9.4.1:
-    dependencies:
-      chalk: 5.6.2
-      cli-cursor: 5.0.0
-      cli-spinners: 3.4.0
-      is-interactive: 2.0.0
-      is-unicode-supported: 2.1.0
-      log-symbols: 7.0.1
-      stdin-discarder: 0.3.2
-      string-width: 8.3.0
 
   oxc-resolver@11.20.0:
     optionalDependencies:
@@ -12585,8 +12604,6 @@ snapshots:
       error-ex: 1.3.4
       json-parse-even-better-errors: 2.3.1
       lines-and-columns: 1.2.4
-
-  parse-ms@4.0.0: {}
 
   parseurl@1.3.3: {}
 
@@ -12670,9 +12687,7 @@ snapshots:
 
   prettier@3.10.1: {}
 
-  pretty-ms@9.3.1:
-    dependencies:
-      parse-ms: 4.0.0
+  pretty-ms@10.0.0: {}
 
   process-nextick-args@2.0.1: {}
 

@@ -72,7 +72,7 @@ export async function buildPipeline(
   });
   const distributionResolver = new ImportResolver(
     new SparqlDistributionResolver(),
-    { importer: qlever.importer, server: qlever.server, strategy: 'import' },
+    { importer: qlever.importer, server: qlever.server, sources: ['dump'] },
   );
 
   // Validate the projection against the SCHEMA-AP-NDE shapes; report violations
