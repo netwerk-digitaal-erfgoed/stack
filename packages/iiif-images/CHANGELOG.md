@@ -1,3 +1,9 @@
+## 0.2.3 (2026-12-08)
+
+### 🩹 Fixes
+
+- **deps:** upgrade @lde/pipeline to 0.52.0 ([#100](https://github.com/netwerk-digitaal-erfgoed/stack/pull/100))
+
 ## 0.2.2 (2026-11-13)
 
 ### 🚀 Features
