@@ -40,7 +40,7 @@
     "tslib": "^2.3.0"
   },
   "devDependencies": {
-    "@lde/pipeline": "^0.52.0",
+    "@lde/pipeline": "^0.54.0",
     "@lde/search": "^0.50.1"
   },
   "peerDependencies": {
