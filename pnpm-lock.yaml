@@ -115,8 +115,8 @@ importers:
         version: 2.9.1
     devDependencies:
       '@lde/pipeline':
-        specifier: ^0.52.0
-        version: 0.52.0
+        specifier: ^0.54.0
+        version: 0.54.0
       '@lde/search':
         specifier: ^0.50.1
         version: 0.50.1(vitest@5.1.0)
@@ -124,20 +124,20 @@ importers:
   packages/linked-art-to-schema-ap:
     dependencies:
       '@lde/dataset-registry-client':
-        specifier: ^0.12.0
-        version: 0.12.1
+        specifier: ^0.13.0
+        version: 0.13.0
       '@lde/pipeline':
-        specifier: ^0.52.0
-        version: 0.52.0
+        specifier: ^0.54.0
+        version: 0.54.0
       '@lde/pipeline-console-reporter':
-        specifier: ^0.43.0
-        version: 0.43.0(@lde/pipeline@0.52.0)
+        specifier: ^0.45.0
+        version: 0.45.0(@lde/pipeline@0.54.0)
       '@lde/pipeline-shacl-validator':
-        specifier: ^0.35.0
-        version: 0.35.0(@lde/dataset@0.10.1)(@lde/pipeline@0.52.0)
+        specifier: ^0.37.0
+        version: 0.37.0(@lde/dataset@0.11.0)(@lde/pipeline@0.54.0)
       '@lde/sparql-qlever':
-        specifier: ^0.23.0
-        version: 0.23.0
+        specifier: ^0.24.0
+        version: 0.24.0
       tslib:
         specifier: ^2.9.1
         version: 2.9.1
@@ -1727,20 +1727,20 @@ packages:
   '@keyv/serialize@1.1.1':
     resolution: {integrity: sha512-dXn3FZhPv0US+7dtJsIi2R+c7qWYiReoEh5zUntWCf4oSpMNib8FDhSoed6m3QyZdx5hK7iLFkYk3rNxwt8vTA==}
 
-  '@lde/dataset-registry-client@0.12.1':
-    resolution: {integrity: sha512-n0S3nnxZPupIVrFoTnpFJNKmlPuaBgCB3WFb3UEXtVYIFRpS/+TMcBhOJqT2Fo1OMYPfqCGw4PXn5KGps0PrtA==}
+  '@lde/dataset-registry-client@0.13.0':
+    resolution: {integrity: sha512-aEdhdFKt4RATILGaukwxHdQDxpU8Gc9f6SBO+5tJWcn5kY28quWETrDqhp2JWvS0tmYXc7oHgA3eGG9ReYdpsQ==}
 
-  '@lde/dataset@0.10.1':
-    resolution: {integrity: sha512-bY5xpArNK88RTFHwj8NLOMyV1t+Fj0xtwIvUDY5y+7b6D8jjEoNeps+kzdAwJKx5CY7wnCiQGJyH5pdKw7OqVw==}
+  '@lde/dataset@0.11.0':
+    resolution: {integrity: sha512-xuyaF0eGyNg6EOma2YhXY7q2uJ/sLJb+rMtwzdk1yEzhdrOHxFAsBQxgTiH4AV8/v2OAZ9Z1cb2DyuBregCyig==}
 
-  '@lde/distribution-downloader@0.9.1':
-    resolution: {integrity: sha512-+8ycZwSz0L/KcloyOGWjUolKdF8PM9HcC5UHa1K4MJg/+yGv3veWcTvaTmG3LVd1XS6qEMOjr5ZLQEdyuRt1jA==}
+  '@lde/distribution-downloader@0.10.0':
+    resolution: {integrity: sha512-xB1S857PNf8Top/s8RXtU0eWXS/d1tcXfe4Ta7ceIpTWsIE+0GF3BNLdrWkiMqxj4qidEsLXzBke8AAEgRqylw==}
 
-  '@lde/distribution-health@0.10.1':
-    resolution: {integrity: sha512-1Y/BVG0iK2vvmdbFvy7ywuMBZxwOvHBvH/ep81j5icOz1cEA5J7BM7624uCnsIEl9eQT64blwhFy2u49GGHVQQ==}
+  '@lde/distribution-health@0.11.0':
+    resolution: {integrity: sha512-PKHa+/ES6gvMg7TLCLuSathlb4/ZYBTVa8LQmQqY/7+LqPMtgwHT38XO//DwFx+sm3dMfvYL3iCETw8JCozVBw==}
 
-  '@lde/distribution-probe@0.8.1':
-    resolution: {integrity: sha512-N4go1bor/4Mme6+KMXR3KBmTMgiLoA26lR/VSqHDGsNqnuRJAytD480WoiAfwERBeXtUi+FpoLfy7ah8UELFSg==}
+  '@lde/distribution-probe@0.9.0':
+    resolution: {integrity: sha512-yfs95cBtO9vq4YoTjwPMIMqTWADWmQ5PP2v2d9++VsVRslKbD720+054OnpK1IMfQRgXaAjEHwOQjAJyfm5MTA==}
 
   '@lde/host-limiter@0.5.0':
     resolution: {integrity: sha512-b1K1VeJVmMruFoX0Y+7I1AQgHOk1U7vVZn8v0cme9izwnpTFJo7g6dy8XrGvqpxikNtSs/x8U6igGGP4KZsnmw==}
@@ -1750,19 +1750,19 @@ packages:
     resolution: {integrity: sha512-BNyrN07s2CkDxRBPPm5gfkRbtbJUyiBMu50SWLNRRUBlQQGUVjkB0sDE8zBLYyA7PrzE5LbYlm/ubKzs8/8aUw==}
     engines: {node: '>=24'}
 
-  '@lde/pipeline-console-reporter@0.43.0':
-    resolution: {integrity: sha512-aVv0j4F8QKxgGqiQdbB/DdCKI84HDoieUtX9hsRhsPIOcmsTUTSFBCqXToc0a+MqnbehTePNCTOLv+ruFDNMDA==}
+  '@lde/pipeline-console-reporter@0.45.0':
+    resolution: {integrity: sha512-wHeyhmidqrkBIwJN1xvonERNzsueLj8ZhSMnfplP8qho3wCqbje8PWC7TRP+r0hbUz4OVUVoxfBMzCxXhgmMow==}
     peerDependencies:
-      '@lde/pipeline': ^0.52.0
+      '@lde/pipeline': ^0.54.0
 
-  '@lde/pipeline-shacl-validator@0.35.0':
-    resolution: {integrity: sha512-8q8Uv2xToG9HRpM5udXovY8odWz70l3rIWEA6sRB6BeQjhaOTwcquy9xPCDdJqlAgdF/0Ry5/4lU6R1uhXeffA==}
+  '@lde/pipeline-shacl-validator@0.37.0':
+    resolution: {integrity: sha512-syN/zbO9IE8LE71emwaB6eLZO9euJoWXF033TZ3UXt7sVyoW4Bpzaq+ANpeYHqm8YwZRliVRBJ8UXefM+oIExg==}
     peerDependencies:
-      '@lde/dataset': ^0.10.1
-      '@lde/pipeline': ^0.52.0
+      '@lde/dataset': ^0.11.0
+      '@lde/pipeline': ^0.54.0
 
-  '@lde/pipeline@0.52.0':
-    resolution: {integrity: sha512-5+4h/uw8yRiU+9+COlluO+m/scNkLKEEv7UtDldUVA3xwZ8mPGbO+xhTulGcvo1XFmxzpxwHdOIYyBgbZ5W2kg==}
+  '@lde/pipeline@0.54.0':
+    resolution: {integrity: sha512-pSi3j5LmYZAMP9gisEm84WwjDsgEX5+5rX3MhcMydlqekJbBJtnHJc5WWrKOMLI/uIDEMfsJMg6swcsv82dM2w==}
 
   '@lde/public-fetch@0.1.0':
     resolution: {integrity: sha512-682wiP1q/a+Ra9uqH/DwCH1uZEaX/baUoNkZH497w+xkHltK24pT3OplUpiwN+L4G6NqGNSRZwvEJWqNjgiFGg==}
@@ -1780,17 +1780,17 @@ packages:
       vitest:
         optional: true
 
-  '@lde/sparql-importer@0.11.1':
-    resolution: {integrity: sha512-fYDnC19ItcHe12HAiWz5bKa6NJdco7pqTgXgcwQUUg/dV91Z1zgZNjpblUOxZBfHiO7H9u48a13S7SWE1xMBag==}
+  '@lde/sparql-importer@0.12.0':
+    resolution: {integrity: sha512-xuOQaqo05rJEYBfpJ6nzvwd25eR/ojBOB9aWmbD/aGV8BQJlhpOtAmRrWzOqdw0iXVwm6BZtAvAnmiqS74eDtA==}
 
-  '@lde/sparql-qlever@0.23.0':
-    resolution: {integrity: sha512-wBKTAq/3Fzu6NNDamMIl5e6yQlPkeQTze3kmg6ttUdAbuE1npedQvTzKoJoiDvx0KTLFcw6XC0p+LLwbD1R+TQ==}
+  '@lde/sparql-qlever@0.24.0':
+    resolution: {integrity: sha512-hFbpTL7jP2MyFBk++P6ENUzJPHi9Vm3ysyvvzBz68rELAuOmvfBXX/DhYsPHaqzbU7PZ3LpRWVsXP6Qy9BGMpg==}
 
   '@lde/sparql-server@0.6.0':
     resolution: {integrity: sha512-9Er5G/IxKi5VvHjLmfzMrY3gaOZr5f1R3C+6cJTetOe8kK+08r2KDhy3Rj3K9YPGH/nuNLTm5aZvmnJNyUObPg==}
 
-  '@lde/task-runner-docker@0.5.0':
-    resolution: {integrity: sha512-mh6gnDAwuQuSRnMVeAT8RGGlojkG7nJsY9NiIT8N7QoLXIEKoUdiiy9UJ+1rbd10Fx12tTID1RE8ZBHS6vFz3g==}
+  '@lde/task-runner-docker@0.5.1':
+    resolution: {integrity: sha512-rpqCJchuiqsOAYbUf1wyti1vv7zKr6gnh7P34dRb9RqbmuQtSg1FcVZWJeENPe7Vyhj1lAqQY+ME+rcPt6qMHQ==}
 
   '@lde/task-runner-http@0.2.0':
     resolution: {integrity: sha512-gZPMkvkeiSBmBXdKE56/+ORvT2LKpsRbCqwEUqOPXFroLx4NLlbnAR1kXelk3Yr19QreFpQyui41VoBsXPHJUQ==}
@@ -2524,24 +2524,12 @@ packages:
     resolution: {integrity: sha512-VpcoQKb2ZnsOQPlPO2mE9hfR0Aidp7drwTCtaXfpdRHGkXeQ5Nv4rnxmxwUoEDRzu6b/3z4n8oTd+sYhe4fAaA==}
     engines: {node: ^20.19.0 || >=22.12.0}
 
-  '@traqula/core@1.3.0':
-    resolution: {integrity: sha512-xVp6sblElVsZeeXIQQ8KNRiUFqobNT/IfgWNymlUlICi69aLJWydSWsKcH+TnS5Sz7LW2BoFpoQiIcErXaXPfQ==}
-    engines: {node: ^20.19.0 || >=22.12.0}
-
   '@traqula/core@1.5.0':
     resolution: {integrity: sha512-KU2yDB2/Lf3Ay1bhHcIbwL2cAjW7EISUhO4n9MlugxDgHwOd5GswFUkxQIyu66E6pHPVoklL5VASV7pJG26RvA==}
     engines: {node: ^20.19.0 || >=22.12.0}
 
-  '@traqula/generator-sparql-1-1@1.4.0':
-    resolution: {integrity: sha512-4C3UETTYFSe8xRKwxkbddRgmBfMncpgk3lcmbgFaFsVatHpZe2CdKFZc+oW+hF8tOu2biJXc09YUdKeWiFNOzw==}
-    engines: {node: ^20.19.0 || >=22.12.0}
-
   '@traqula/generator-sparql-1-1@1.5.0':
     resolution: {integrity: sha512-tx/swfS/8/M05pJgsxUxbrSIW4LCJt71VbguK+qoelVXm9O56H4qQGwTbs99w9R++m5h/nDxkf/h/Y5G6jlVxA==}
-    engines: {node: ^20.19.0 || >=22.12.0}
-
-  '@traqula/parser-sparql-1-1@1.4.0':
-    resolution: {integrity: sha512-+EcGTlk7QzRBJVH81pE8SDNSneD1glYnfcVNkQi4yWXA7Tw0IYfsINKmNawfJxylcjGr44arh3Qn4HBNtB2agg==}
     engines: {node: ^20.19.0 || >=22.12.0}
 
   '@traqula/parser-sparql-1-1@1.5.0':
@@ -2550,10 +2538,6 @@ packages:
 
   '@traqula/parser-sparql-1-2@1.4.0':
     resolution: {integrity: sha512-Ic7Thg0FTC/X/0TNKvs0Im/kuYBXi/3L2En2ulIvfmr6q3g/4YxOlj9wA5M4Ej389QcmujVwboa5KLsqEih0bQ==}
-    engines: {node: ^20.19.0 || >=22.12.0}
-
-  '@traqula/rules-sparql-1-1@1.4.0':
-    resolution: {integrity: sha512-EuFbKVUOJQGBlRqoG6+aNoZXft3p1H9a4Yn9iHYsxgv5AKlUu8XzweyKh3ouvQk3P+qO2KWnsGwZ8Z3kEPQ/jg==}
     engines: {node: ^20.19.0 || >=22.12.0}
 
   '@traqula/rules-sparql-1-1@1.5.0':
@@ -9060,7 +9044,7 @@ snapshots:
     dependencies:
       '@rdfjs/types': 2.0.1
       '@traqula/algebra-transformations-1-2': 1.4.0
-      '@traqula/core': 1.3.0
+      '@traqula/core': 1.5.0
       rdf-terms: 2.0.0
 
   '@comunica/utils-bindings-factory@5.4.0':
@@ -9319,36 +9303,36 @@ snapshots:
 
   '@keyv/serialize@1.1.1': {}
 
-  '@lde/dataset-registry-client@0.12.1':
+  '@lde/dataset-registry-client@0.13.0':
     dependencies:
-      '@lde/dataset': 0.10.1
-      '@traqula/generator-sparql-1-1': 1.4.0
-      '@traqula/parser-sparql-1-1': 1.4.0
-      '@traqula/rules-sparql-1-1': 1.4.0
+      '@lde/dataset': 0.11.0
+      '@traqula/generator-sparql-1-1': 1.5.0
+      '@traqula/parser-sparql-1-1': 1.5.0
+      '@traqula/rules-sparql-1-1': 1.5.0
       ldkit: 2.10.1
       tslib: 2.9.1
 
-  '@lde/dataset@0.10.1':
+  '@lde/dataset@0.11.0':
     dependencies:
       tslib: 2.9.1
 
-  '@lde/distribution-downloader@0.9.1':
+  '@lde/distribution-downloader@0.10.0':
     dependencies:
-      '@lde/dataset': 0.10.1
+      '@lde/dataset': 0.11.0
       filenamify-url: 4.0.0
       tslib: 2.9.1
 
-  '@lde/distribution-health@0.10.1':
+  '@lde/distribution-health@0.11.0':
     dependencies:
-      '@lde/distribution-probe': 0.8.1
-      '@lde/sparql-importer': 0.11.1
+      '@lde/distribution-probe': 0.9.0
+      '@lde/sparql-importer': 0.12.0
       tslib: 2.9.1
     transitivePeerDependencies:
       - encoding
 
-  '@lde/distribution-probe@0.8.1':
+  '@lde/distribution-probe@0.9.0':
     dependencies:
-      '@lde/dataset': 0.10.1
+      '@lde/dataset': 0.11.0
       '@lde/host-limiter': 0.5.0
       jsonld-context-parser: 2.4.0
       rdf-parse: 5.0.0
@@ -9365,19 +9349,19 @@ snapshots:
       '@iiif/parser': 4.0.6
       tslib: 2.9.1
 
-  '@lde/pipeline-console-reporter@0.43.0(@lde/pipeline@0.52.0)':
+  '@lde/pipeline-console-reporter@0.45.0(@lde/pipeline@0.54.0)':
     dependencies:
-      '@lde/pipeline': 0.52.0
+      '@lde/pipeline': 0.54.0
       chalk: 6.0.1
       log-symbols: 7.0.1
       ora: 10.0.0
       pretty-ms: 10.0.0
       tslib: 2.9.1
 
-  '@lde/pipeline-shacl-validator@0.35.0(@lde/dataset@0.10.1)(@lde/pipeline@0.52.0)':
+  '@lde/pipeline-shacl-validator@0.37.0(@lde/dataset@0.11.0)(@lde/pipeline@0.54.0)':
     dependencies:
-      '@lde/dataset': 0.10.1
-      '@lde/pipeline': 0.52.0
+      '@lde/dataset': 0.11.0
+      '@lde/pipeline': 0.54.0
       '@rdfjs/types': 2.0.1
       rdf-dereference: 5.0.0
       rdf-ext: 2.6.0
@@ -9386,14 +9370,14 @@ snapshots:
     transitivePeerDependencies:
       - encoding
 
-  '@lde/pipeline@0.52.0':
+  '@lde/pipeline@0.54.0':
     dependencies:
-      '@lde/dataset': 0.10.1
-      '@lde/dataset-registry-client': 0.12.1
-      '@lde/distribution-health': 0.10.1
-      '@lde/distribution-probe': 0.8.1
+      '@lde/dataset': 0.11.0
+      '@lde/dataset-registry-client': 0.13.0
+      '@lde/distribution-health': 0.11.0
+      '@lde/distribution-probe': 0.9.0
       '@lde/host-limiter': 0.5.0
-      '@lde/sparql-importer': 0.11.1
+      '@lde/sparql-importer': 0.12.0
       '@lde/sparql-server': 0.6.0
       '@rdfjs/namespace': 2.0.1
       '@rdfjs/types': 2.0.1
@@ -9429,21 +9413,21 @@ snapshots:
     optionalDependencies:
       vitest: 5.1.0(@types/node@26.6.6)(@vitest/coverage-v8@5.1.0)(vite@8.3.8(@types/node@26.6.6)(jiti@2.7.0)(yaml@2.9.1))
 
-  '@lde/sparql-importer@0.11.1':
+  '@lde/sparql-importer@0.12.0':
     dependencies:
-      '@lde/dataset': 0.10.1
-      '@lde/distribution-downloader': 0.9.1
+      '@lde/dataset': 0.11.0
+      '@lde/distribution-downloader': 0.10.0
       '@lde/task-runner': 0.4.0
       tslib: 2.9.1
 
-  '@lde/sparql-qlever@0.23.0':
+  '@lde/sparql-qlever@0.24.0':
     dependencies:
-      '@lde/dataset': 0.10.1
-      '@lde/distribution-downloader': 0.9.1
-      '@lde/sparql-importer': 0.11.1
+      '@lde/dataset': 0.11.0
+      '@lde/distribution-downloader': 0.10.0
+      '@lde/sparql-importer': 0.12.0
       '@lde/sparql-server': 0.6.0
       '@lde/task-runner': 0.4.0
-      '@lde/task-runner-docker': 0.5.0
+      '@lde/task-runner-docker': 0.5.1
       '@lde/task-runner-http': 0.2.0
       '@lde/task-runner-native': 0.4.0
       '@lde/wait-for-sparql': 0.4.0
@@ -9460,7 +9444,7 @@ snapshots:
     dependencies:
       tslib: 2.9.1
 
-  '@lde/task-runner-docker@0.5.0':
+  '@lde/task-runner-docker@0.5.1':
     dependencies:
       '@lde/task-runner': 0.4.0
       dockerode: 5.0.1
@@ -10148,20 +10132,20 @@ snapshots:
   '@traqula/algebra-sparql-1-1@1.4.0':
     dependencies:
       '@traqula/algebra-transformations-1-1': 1.4.0
-      '@traqula/core': 1.3.0
-      '@traqula/rules-sparql-1-1': 1.4.0
+      '@traqula/core': 1.5.0
+      '@traqula/rules-sparql-1-1': 1.5.0
 
   '@traqula/algebra-sparql-1-2@1.4.0':
     dependencies:
       '@traqula/algebra-sparql-1-1': 1.4.0
       '@traqula/algebra-transformations-1-1': 1.4.0
       '@traqula/algebra-transformations-1-2': 1.4.0
-      '@traqula/core': 1.3.0
+      '@traqula/core': 1.5.0
 
   '@traqula/algebra-transformations-1-1@1.4.0':
     dependencies:
-      '@traqula/core': 1.3.0
-      '@traqula/rules-sparql-1-1': 1.4.0
+      '@traqula/core': 1.5.0
+      '@traqula/rules-sparql-1-1': 1.5.0
       fast-deep-equal: 3.1.3
       rdf-data-factory: 2.1.0
       rdf-isomorphic: 2.0.1
@@ -10175,28 +10159,14 @@ snapshots:
 
   '@traqula/chevrotain@1.1.0': {}
 
-  '@traqula/core@1.3.0':
-    dependencies:
-      '@traqula/chevrotain': 1.1.0
-
   '@traqula/core@1.5.0':
     dependencies:
       '@traqula/chevrotain': 1.1.0
-
-  '@traqula/generator-sparql-1-1@1.4.0':
-    dependencies:
-      '@traqula/core': 1.3.0
-      '@traqula/rules-sparql-1-1': 1.4.0
 
   '@traqula/generator-sparql-1-1@1.5.0':
     dependencies:
       '@traqula/core': 1.5.0
       '@traqula/rules-sparql-1-1': 1.5.0
-
-  '@traqula/parser-sparql-1-1@1.4.0':
-    dependencies:
-      '@traqula/core': 1.3.0
-      '@traqula/rules-sparql-1-1': 1.4.0
 
   '@traqula/parser-sparql-1-1@1.5.0':
     dependencies:
@@ -10205,16 +10175,11 @@ snapshots:
 
   '@traqula/parser-sparql-1-2@1.4.0':
     dependencies:
-      '@traqula/core': 1.3.0
-      '@traqula/parser-sparql-1-1': 1.4.0
-      '@traqula/rules-sparql-1-1': 1.4.0
+      '@traqula/core': 1.5.0
+      '@traqula/parser-sparql-1-1': 1.5.0
+      '@traqula/rules-sparql-1-1': 1.5.0
       '@traqula/rules-sparql-1-2': 1.4.0
       rdf-data-factory: 2.1.0
-
-  '@traqula/rules-sparql-1-1@1.4.0':
-    dependencies:
-      '@traqula/chevrotain': 1.1.0
-      '@traqula/core': 1.3.0
 
   '@traqula/rules-sparql-1-1@1.5.0':
     dependencies:
@@ -10223,8 +10188,8 @@ snapshots:
 
   '@traqula/rules-sparql-1-2@1.4.0':
     dependencies:
-      '@traqula/core': 1.3.0
-      '@traqula/rules-sparql-1-1': 1.4.0
+      '@traqula/core': 1.5.0
+      '@traqula/rules-sparql-1-1': 1.5.0
 
   '@ts-jison/common@0.4.1-alpha.4': {}
 
