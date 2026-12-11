@@ -118,8 +118,8 @@ importers:
         specifier: ^0.54.0
         version: 0.54.0
       '@lde/search':
-        specifier: ^0.50.1
-        version: 0.50.1(vitest@5.1.0)
+        specifier: ^0.52.1
+        version: 0.52.1(vitest@5.1.0)
 
   packages/linked-art-to-schema-ap:
     dependencies:
@@ -1718,6 +1718,9 @@ packages:
   '@keyv/serialize@1.1.1':
     resolution: {integrity: sha512-dXn3FZhPv0US+7dtJsIi2R+c7qWYiReoEh5zUntWCf4oSpMNib8FDhSoed6m3QyZdx5hK7iLFkYk3rNxwt8vTA==}
 
+  '@lde/cql2@0.0.2':
+    resolution: {integrity: sha512-IruB4b6sKZd1vYXduQi24jXCa07UQ2vsZ3DZ1Z5p8OsCUsnQXyfRLu/iF2nZkGJQWvsCaA15plAOlb7ojC6KhA==}
+
   '@lde/dataset-registry-client@0.13.0':
     resolution: {integrity: sha512-aEdhdFKt4RATILGaukwxHdQDxpU8Gc9f6SBO+5tJWcn5kY28quWETrDqhp2JWvS0tmYXc7oHgA3eGG9ReYdpsQ==}
 
@@ -1763,8 +1766,8 @@ packages:
     resolution: {integrity: sha512-u6w/xh16z9BmmDkl9G4VjyHV9AdBi+8Ktxba79kGNH+ovNlEBPksKXkGDRfuT2+1n7IEW1KqLR3G5pPQJqnjGQ==}
     engines: {node: '>=24'}
 
-  '@lde/search@0.50.1':
-    resolution: {integrity: sha512-qLc0Y/7RNaL0L0JoLJRUEY/BTxNsDYDh65Fr4P+RlQSTMq8J8osrVtLn8RQNldhsKFp/Ua02dCMcJGT5E4XrGA==}
+  '@lde/search@0.52.1':
+    resolution: {integrity: sha512-w0wDsd3sqTQVYZBa2IGXTJ0trjGbjkz0bFSNqlnWUqRmCWQpY1oHhElOeFOI/05eP9A5J3+oFxA6jg2YIfpKrQ==}
     peerDependencies:
       vitest: '>=4.0.0'
     peerDependenciesMeta:
@@ -4374,8 +4377,8 @@ packages:
     resolution: {integrity: sha512-wI9Nui/L8VfADa/cr/7NQruaASk1k23/Uh1khQ02BCVYiiy8F4AhOGnQzJy3Fl/c44GnYSbZHv8g7EcG3kJ1Qg==}
     engines: {node: '>=20'}
 
-  lru-cache@11.5.3:
-    resolution: {integrity: sha512-U4N8FgzmWxc8k1VH8Kr6lQg18U7Fjvby6wXHVRX/ZZ7IwWbRMgrRbP0Wrb5q5NVinryp4SQampHKdvtecItxUg==}
+  lru-cache@11.5.4:
+    resolution: {integrity: sha512-B8nJCTi8JuSaDBg0tBdnImV6j5O2CXaqKfdj24ZTCFbyivN8KZ2Z+RL3aHjwJAfLutD9cNnObG4SIgW4gMufiw==}
     engines: {node: 20 || >=22}
 
   lru-cache@5.1.1:
@@ -5378,8 +5381,8 @@ packages:
   undici-types@8.9.0:
     resolution: {integrity: sha512-KTDyRTYX8sWmKXAikPHHSyc63CRPETMctyjKFupcC6OBLXT3xsN0e9aF7m+mIXutFWpUXuedtowG7iLOzp0kQg==}
 
-  undici@6.29.1:
-    resolution: {integrity: sha512-EvRlUt/QqAEvXdQeRMYUfwOQsfzpDztykrG2owGEE/rBOBoYv9uF39ZzsNDh4lTFHhTr2XOZjKkYgueD12ZmGA==}
+  undici@6.29.2:
+    resolution: {integrity: sha512-C+UmjyhIX6k9Mtr3VtxoPU6FmxV44MSEX/y/TSJG67OkAAYdrCUyBf9V9WGGejinKm/x3vj9CYCTmF5NV0cq2w==}
     engines: {node: '>=18.17'}
 
   undici@7.30.1:
@@ -7627,7 +7630,7 @@ snapshots:
       '@comunica/types': 5.4.0
       '@comunica/utils-algebra': 5.4.0
       '@comunica/utils-query-operation': 5.4.0
-      lru-cache: 11.5.3
+      lru-cache: 11.5.4
     transitivePeerDependencies:
       - encoding
 
@@ -7983,7 +7986,7 @@ snapshots:
       '@comunica/utils-algebra': 5.4.0
       '@comunica/utils-query-operation': 5.4.0
       '@rdfjs/types': 2.0.1
-      lru-cache: 11.5.3
+      lru-cache: 11.5.4
     transitivePeerDependencies:
       - encoding
 
@@ -8436,7 +8439,7 @@ snapshots:
       '@jeswr/stream-to-string': 2.0.0
       jsonld-context-parser: 2.4.0
       jsonld-streaming-parser: 5.0.2
-      lru-cache: 11.5.3
+      lru-cache: 11.5.4
     transitivePeerDependencies:
       - encoding
 
@@ -9025,7 +9028,7 @@ snapshots:
       '@rdfjs/types': 2.0.1
       '@types/yargs': 17.0.35
       asynciterator: 3.10.0
-      lru-cache: 11.5.3
+      lru-cache: 11.5.4
 
   '@comunica/utils-algebra@5.4.0':
     dependencies:
@@ -9058,7 +9061,7 @@ snapshots:
       '@comunica/types': 5.4.0
       '@comunica/utils-algebra': 5.4.0
       '@rdfjs/types': 2.0.1
-      lru-cache: 11.5.3
+      lru-cache: 11.5.4
       rdf-data-factory: 2.1.0
       rdf-string: 2.0.1
     transitivePeerDependencies:
@@ -9127,7 +9130,7 @@ snapshots:
   '@digitalbazaar/http-client@4.4.0':
     dependencies:
       ky: 1.14.3
-      undici: 6.29.1
+      undici: 6.29.2
 
   '@emnapi/core@1.10.0':
     dependencies:
@@ -9274,6 +9277,10 @@ snapshots:
 
   '@keyv/serialize@1.1.1': {}
 
+  '@lde/cql2@0.0.2':
+    dependencies:
+      tslib: 2.9.1
+
   '@lde/dataset-registry-client@0.13.0':
     dependencies:
       '@lde/dataset': 0.11.0
@@ -9374,8 +9381,9 @@ snapshots:
       '@lde/host-limiter': 0.5.0
       tslib: 2.9.1
 
-  '@lde/search@0.50.1(vitest@5.1.0)':
+  '@lde/search@0.52.1(vitest@5.1.0)':
     dependencies:
+      '@lde/cql2': 0.0.2
       '@lde/text-normalization': 0.3.0
       '@rdfjs/types': 2.0.1
       inflection: 3.0.2
@@ -12160,7 +12168,7 @@ snapshots:
 
   lowercase-keys@4.0.1: {}
 
-  lru-cache@11.5.3: {}
+  lru-cache@11.5.4: {}
 
   lru-cache@5.1.1:
     dependencies:
@@ -13461,7 +13469,7 @@ snapshots:
 
   undici-types@8.9.0: {}
 
-  undici@6.29.1: {}
+  undici@6.29.2: {}
 
   undici@7.30.1: {}
 
