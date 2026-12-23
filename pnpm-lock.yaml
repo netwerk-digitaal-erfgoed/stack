@@ -66,11 +66,11 @@ importers:
         specifier: 24.0.4
         version: 24.0.4(@swc-node/register@1.11.1(@swc/core@1.15.8(@swc/helpers@0.5.24))(@swc/types@0.1.26)(typescript@6.0.3))(@swc/core@1.15.8(@swc/helpers@0.5.24))
       prettier:
-        specifier: ^3.10.2
-        version: 3.10.2
+        specifier: ^3.10.3
+        version: 3.10.3
       prettier-plugin-packagejson:
         specifier: ^3.1.0
-        version: 3.1.0(prettier@3.10.2)
+        version: 3.1.0(prettier@3.10.3)
       tslib:
         specifier: ^2.9.1
         version: 2.9.1
@@ -4941,8 +4941,8 @@ packages:
       prettier:
         optional: true
 
-  prettier@3.10.2:
-    resolution: {integrity: sha512-VQGIFOC0JNYLvfT57+Tre9wvgpc1Njx0JcnTDwRD6IFQGPTfPMghvi2A7gSwa/I0emKTK4KpBIN4mWYHyCDNDQ==}
+  prettier@3.10.3:
+    resolution: {integrity: sha512-BTnIlluKDaNehpeqxmLdnGWzqQymkp9A7bk0oPcKBeXaTGreVa0Kc/Wmu/T1baKNCbxvDPBVCaRP4ZGCfL16QA==}
     engines: {node: '>=14'}
     hasBin: true
 
@@ -12855,13 +12855,13 @@ snapshots:
 
   prelude-ls@1.2.1: {}
 
-  prettier-plugin-packagejson@3.1.0(prettier@3.10.2):
+  prettier-plugin-packagejson@3.1.0(prettier@3.10.3):
     dependencies:
       sort-package-json: 4.1.0
     optionalDependencies:
-      prettier: 3.10.2
+      prettier: 3.10.3
 
-  prettier@3.10.2: {}
+  prettier@3.10.3: {}
 
   pretty-ms@10.0.0: {}
 
